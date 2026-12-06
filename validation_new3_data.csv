@@ -1,0 +1,63 @@
+source,locator,group,quantity,mean,sd,n,unit,how_read,note
+Kawasaki2011,p753 text (Results Exp1),45cm,plateau_IOP,30.00,2.59,10,mmHg,text,porcine ex vivo; closed eye; BSS+beads from bottle via 27G needle at 12 o'clock for 20 s; 16G needle + DI-151RS sensor in AC at 9 o'clock; needle length and tubing not stated
+Kawasaki2011,p753 text,85cm,plateau_IOP,56.12,3.73,10,mmHg,text,same
+Kawasaki2011,p753 text,145cm,plateau_IOP,105.72,3.91,10,mmHg,text,same
+Kawasaki2011,p753 text,285cm,plateau_IOP,210.51,15.34,10,mmHg,text,same
+Kawasaki2011,p753-754 text,45cm,t_plateau,17.8,0.8,10,s,text,definition of plateau not stated; perfusion lasted 20 s
+Kawasaki2011,p753-754 text,85cm,t_plateau,16.6,0.7,10,s,text,same
+Kawasaki2011,p753-754 text,145cm,t_plateau,13.8,1.2,10,s,text,same
+Kawasaki2011,p754 text,285cm,t_plateau,10.1,1.0,10,s,text,same
+Kawasaki2011,Fig2 (p753),all,IOP_before_perfusion,5,0,4,mmHg,read from figure,representative traces start roughly 3-8 mmHg (grid reading; used 3/5/8 as sensitivity)
+Kawasaki2011,Table2 (p755),OVD-A,initial_IOP,3.58,1.61,20,mmHg,table,after 0.4 mL OVD via 2.8 mm incision then CCC (6.5 mm) then 16G sensor; before hydrodissection; MW 0.6-1.2 MDa 10 mg/mL
+Kawasaki2011,Table2 (p755),OVD-B,initial_IOP,4.28,1.91,20,mmHg,table,MW 1.53-2.13 MDa 10 mg/mL
+Kawasaki2011,Table2 (p755),OVD-C,initial_IOP,4.24,1.25,20,mmHg,table,MW 1.9-3.9 MDa 10 mg/mL cohesive
+Kawasaki2011,Table2 (p755),OVD-D,initial_IOP,4.25,1.33,20,mmHg,table,MW ~4 MDa 23 mg/mL viscoadaptive
+Kawasaki2011,Table2 (p755),OVD-E,initial_IOP,3.61,1.34,20,mmHg,table,HA 30 mg/mL (0.5 MDa) + CS 40 mg/mL; ANOVA across OVDs p=0.34
+Kawasaki2011,Table2 (p755),OVD-A,peak_IOP_hydrodissection,15.49,12.42,20,mmHg,table,hydrodissection BSS ~3.0 mL per 10 s (nominal; manual) via Nagahara cannula
+Kawasaki2011,Table2 (p755),OVD-B,peak_IOP_hydrodissection,21.08,8.90,20,mmHg,table,
+Kawasaki2011,Table2 (p755),OVD-C,peak_IOP_hydrodissection,40.96,33.20,20,mmHg,table,peak within 2 s of start (text p755)
+Kawasaki2011,Table2 (p755),OVD-D,peak_IOP_hydrodissection,115.33,64.92,20,mmHg,table,peak within 2 s of start
+Kawasaki2011,Table2 (p755),OVD-E,peak_IOP_hydrodissection,56.08,47.85,20,mmHg,table,peak within 2 s of start; ANOVA p<.001
+Kawasaki2011,Table2 (p755),OVD-A,BSS_injected,1.38,0.79,20,mL,table,ANOVA p=0.47
+Kawasaki2011,Table2 (p755),OVD-B,BSS_injected,1.29,0.83,20,mL,table,
+Kawasaki2011,Table2 (p755),OVD-C,BSS_injected,1.05,0.67,20,mL,table,
+Kawasaki2011,Table2 (p755),OVD-D,BSS_injected,1.50,1.02,20,mL,table,
+Kawasaki2011,Table2 (p755),OVD-E,BSS_injected,1.45,1.02,20,mL,table,
+Kawasaki2011,Fig4D (p755),OVD-D example,t_start_to_peak,1.35,0,1,s,read from figure,start arrow ~0.65 s; peak 137.80 mmHg (caption) at ~2.0 s; pre-injection trace ~7 mmHg
+Handzel2026Graefes,Table2 (p1475),ACV<100,IOP_T1,26.3,8.5,44,mmHg,table,human; iCare 200 (range 7-50 mmHg); Sirius Scheimpflug ACV
+Handzel2026Graefes,Table2 (p1475),ACV<100,IOP_T2,77.7,9.5,44,mmHg,table,outside iCare range
+Handzel2026Graefes,Table2 (p1475),ACV<100,IOP_T3,19.1,9.5,44,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACV>=100,IOP_T1,24.7,7.1,98,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACV>=100,IOP_T2,81.0,10.2,98,mmHg,table,outside iCare range
+Handzel2026Graefes,Table2 (p1475),ACV>=100,IOP_T3,17.2,10.2,98,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACD<2.5,IOP_T1,26.6,8.5,65,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACD<2.5,IOP_T2,79.8,9.3,65,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACD<2.5,IOP_T3,18.6,8.8,65,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACD>=2.5,IOP_T1,24.2,6.8,68,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACD>=2.5,IOP_T2,79.6,10.6,68,mmHg,table,
+Handzel2026Graefes,Table2 (p1475),ACD>=2.5,IOP_T3,16.9,11.3,68,mmHg,table,
+Handzel2026Graefes,Table3 (p1475),ACV<100,IOP_drop_CCC,58.5,11.9,44,mmHg,table,
+Handzel2026Graefes,Table3 (p1475),ACV>=100,IOP_drop_CCC,63.8,13.4,98,mmHg,table,
+Handzel2026Graefes,Table3 (p1475),ACD<2.5,IOP_drop_CCC,61.2,11.6,65,mmHg,table,
+Handzel2026Graefes,Table3 (p1475),ACD>=2.5,IOP_drop_CCC,62.8,14.6,68,mmHg,table,
+Handzel2026Graefes,Table3 (p1475),HA,IOP_drop_CCC,58.0,13.1,38,mmHg,table,abstract gives SD 13.7
+Handzel2026Graefes,Table3 (p1475),HPMC,IOP_drop_CCC,61.3,10.4,32,mmHg,table,
+Handzel2026Graefes,Table3 (p1475),SST,IOP_drop_CCC,64.7,13.8,72,mmHg,table,
+Handzel2026Graefes,Fig1 (p1474),HA RN,n_analyzed,23,0,23,eyes,figure text,allocation boxes in Fig1 are inconsistent (HA/UF 38; HPMC/UF 72; SST/RN 32); analyzed boxes sum to 38/32/72
+Handzel2026Graefes,Fig1 (p1474),HA UF,n_analyzed,15,0,15,eyes,figure text,
+Handzel2026Graefes,Fig1 (p1474),HPMC RN,n_analyzed,26,0,26,eyes,figure text,
+Handzel2026Graefes,Fig1 (p1474),HPMC UF,n_analyzed,6,0,6,eyes,figure text,
+Handzel2026Graefes,Fig1 (p1474),SST RN,n_analyzed,33,0,33,eyes,figure text,
+Handzel2026Graefes,Fig1 (p1474),SST UF,n_analyzed,39,0,39,eyes,figure text,
+Handzel2026Graefes,Fig4 (p1478),HA RN,IOP_drop_CCC_fig,52.1,0,0,mmHg,digitized (bar top; +-0.2),identical to Int Ophthalmol 2026 Table 3 cell (52.1/10.7/47)
+Handzel2026Graefes,Fig4 (p1478),HA UF,IOP_drop_CCC_fig,62.3,0,0,mmHg,digitized,Int Ophthalmol 62.4
+Handzel2026Graefes,Fig4 (p1478),HPMC RN,IOP_drop_CCC_fig,60.4,0,0,mmHg,digitized,Int Ophthalmol 60.5
+Handzel2026Graefes,Fig4 (p1478),HPMC UF,IOP_drop_CCC_fig,68.6,0,0,mmHg,digitized,Int Ophthalmol 68.7
+Handzel2026Graefes,Fig4 (p1478),SST RN,IOP_drop_CCC_fig,56.7,0,0,mmHg,digitized,Int Ophthalmol 56.6
+Handzel2026Graefes,Fig4 (p1478),SST UF,IOP_drop_CCC_fig,70.7,0,0,mmHg,digitized,Int Ophthalmol 70.8
+Handzel2026IntOphthalmol,Table3 (p5),HA RN,IOP_drop_CCC,52.1,10.7,47,mmHg,table (local PDF),261-eye cohort; ethics Az 24-142-BO (same number as Graefes 2026)
+Handzel2026IntOphthalmol,Table3 (p5),HA UF,IOP_drop_CCC,62.4,11.5,43,mmHg,table,
+Handzel2026IntOphthalmol,Table3 (p5),HPMC RN,IOP_drop_CCC,60.5,10.0,50,mmHg,table,
+Handzel2026IntOphthalmol,Table3 (p5),HPMC UF,IOP_drop_CCC,68.7,14.1,34,mmHg,table,
+Handzel2026IntOphthalmol,Table3 (p5),SST RN,IOP_drop_CCC,56.6,12.7,47,mmHg,table,
+Handzel2026IntOphthalmol,Table3 (p5),SST UF,IOP_drop_CCC,70.8,9.9,40,mmHg,table,

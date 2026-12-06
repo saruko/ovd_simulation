@@ -1,0 +1,32 @@
+# Personal / local environment & credentials
+.env
+.env.*
+*.key
+*.pem
+*credential*
+*secret*
+*.local.*
+
+# Manuscript drafts, copyrighted literature PDFs, and local build scripts
+docs/
+paper_build_docx.py
+*.docx
+*.pdf
+
+# Local IDE / OS / Python caches / logs
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated figure images (reproducible via paper_figures.py / paper_fig4_cfd.py)
+figures/
+output/*.png
+output/cfd/*.png

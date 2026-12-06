@@ -1,0 +1,89 @@
+source,locator,group,quantity,mean,sd,n,unit,how_read,note
+Holmen2001,Fig5 left,initIOP0,ACD_before,2.29,0.23,20,mm,digitized,porcine; 100 eyes before surgery in 5 initial-IOP groups (n per group not stated; 20 assumed); IOP set by tension ring; EAS-1000 Scheimpflug
+Holmen2001,Fig5 left,initIOP10,ACD_before,2.22,0.31,20,mm,digitized,same
+Holmen2001,Fig5 left,initIOP20,ACD_before,2.17,0.28,20,mm,digitized,same
+Holmen2001,Fig5 left,initIOP30,ACD_before,2.23,0.28,20,mm,digitized,same
+Holmen2001,Fig5 left,initIOP40,ACD_before,2.11,0.20,20,mm,digitized,same
+Holmen2001,Fig5 right,initIOP0,ACD_after_overfill,3.35,0.44,10,mm,digitized,Healon overfilled through incision; 50 eyes in 5 groups (n per group not stated; 10 assumed); mean = midpoint of SD bar
+Holmen2001,Fig5 right,initIOP10,ACD_after_overfill,2.55,0.34,10,mm,digitized,same
+Holmen2001,Fig5 right,initIOP20,ACD_after_overfill,2.20,0.31,10,mm,digitized,same
+Holmen2001,Fig5 right,initIOP30,ACD_after_overfill,2.10,0.25,10,mm,digitized,same
+Holmen2001,Fig5 right,initIOP40,ACD_after_overfill,1.75,0.22,10,mm,digitized,same
+Holmen2001,Fig6,initIOP0,IOP_after_overfill,12.7,3.9,10,mmHg,digitized,pneumatonometer (Mentor Model 30); Kruskal-Wallis p=0.59 between groups (text)
+Holmen2001,Fig6,initIOP10,IOP_after_overfill,13.5,4.5,10,mmHg,digitized,same
+Holmen2001,Fig6,initIOP20,IOP_after_overfill,14.2,3.0,10,mmHg,digitized,same
+Holmen2001,Fig6,initIOP30,IOP_after_overfill,16.3,6.7,10,mmHg,digitized,same
+Holmen2001,Fig6,initIOP40,IOP_after_overfill,15.4,8.0,10,mmHg,digitized,same
+Holmen2001,Results Exp I,all,ACD_baseline,2.28,0.18,100,mm,text,overall porcine ACD
+Holmen2003,Fig2,Healon,ACD_change_after_injection,45.7,13.1,10,%,digitized,porcine; initial IOP 10-15 mmHg; 3.2 mm tunnel; OVD injected until leakage (overfill); IOP after injection not measured; OVD volume not stated
+Holmen2003,Fig2,Biolon Prime,ACD_change_after_injection,71.5,11.1,10,%,digitized,same
+Holmen2003,Fig2,Healon GV,ACD_change_after_injection,62.4,17.2,10,%,digitized,same
+Holmen2003,Fig2,Viscoat,ACD_change_after_injection,74.0,24.2,10,%,digitized,same
+Holmen2003,Fig2,Healon5,ACD_change_after_injection,95.7,13.6,10,%,digitized,same
+Holmen2003,Fig2,Amvisc Plus,ACD_change_after_injection,68.4,18.7,10,%,digitized,same
+Holmen2003,Fig2,Provisc,ACD_change_after_injection,56.3,22.7,10,%,digitized,same
+Holmen2003,Fig2,Biolon,ACD_change_after_injection,46.2,18.7,10,%,digitized,same
+Holmen2003,Fig3,Healon,ACD_change_after_CCC,14.5,9.7,10,%,digitized,top tick of Fig3 is 150 (175 tick not detected); CCC instrument not stated
+Holmen2003,Fig3,Biolon Prime,ACD_change_after_CCC,39.0,15.3,10,%,digitized,same
+Holmen2003,Fig3,Healon GV,ACD_change_after_CCC,42.5,14.7,10,%,digitized,same
+Holmen2003,Fig3,Viscoat,ACD_change_after_CCC,42.0,20.4,10,%,digitized,same
+Holmen2003,Fig3,Healon5,ACD_change_after_CCC,72.6,14.7,10,%,digitized,same
+Holmen2003,Fig3,Amvisc Plus,ACD_change_after_CCC,38.5,13.7,10,%,digitized,same
+Holmen2003,Fig3,Provisc,ACD_change_after_CCC,25.2,18.3,10,%,digitized,same
+Holmen2003,Fig3,Biolon,ACD_change_after_CCC,14.0,15.3,10,%,digitized,same
+Suzuki2026,Table 1,UVCS,ACD_before_surge,4.92,1.20,10,mm,table,porcine; slit side view; BSS irrigation; IOP setpoints 20/30/40 pooled; corneal apex to lens apex
+Suzuki2026,Table 1,UVCS,ACD_after_surge,4.77,1.20,10,mm,table,same
+Suzuki2026,Table 1,UVCS,ACD_change,0.15,0.06,10,mm,table,paired; SD may pool settings (not stated)
+Suzuki2026,Table 1,UVCS,IOP_baseline_minus_min,19.1,5.9,10,mmHg,table,calibrated pressure transducer in AC
+Suzuki2026,Table 1,UVCS,IOP_reduction_rate,62.1,6.7,10,%,table,(baseline-min)/baseline
+Suzuki2026,Table 1,UVCS,surge_duration,0.16,0.02,10,s,table,
+Suzuki2026,Table 1,UVCS,surge_volume,2.84,1.16,10,uL,table,computed from IOP and duration with conversion equation of ref 13 (Dyk & Miller 2018 mechanical model of HUMAN eye compliance); not an independent porcine measurement
+Suzuki2026,Table 1,CAS,ACD_before_surge,4.77,0.79,10,mm,table,same as UVCS
+Suzuki2026,Table 1,CAS,ACD_after_surge,4.34,0.78,10,mm,table,same
+Suzuki2026,Table 1,CAS,ACD_change,0.43,0.14,10,mm,table,same
+Suzuki2026,Table 1,CAS,IOP_baseline_minus_min,26.9,6.3,10,mmHg,table,same
+Suzuki2026,Table 1,CAS,IOP_reduction_rate,81.5,6.8,10,%,table,same
+Suzuki2026,Table 1,CAS,surge_duration,0.38,0.07,10,s,table,
+Suzuki2026,Table 1,CAS,surge_volume,14.84,4.38,10,uL,table,same as UVCS (human-compliance conversion)
+Mansoor2020,Table 1,90% Viscoat,ACD_increase_after_OVD,0.84,0.31,8,mm,table,porcine; 0.30 mL via 30G needle; no incision described; IOP not measured before/after injection; Visante AS-OCT; energy group assigned after ACD measurement
+Mansoor2020,Table 1,90% Provisc,ACD_increase_after_OVD,0.67,0.37,8,mm,table,same
+Mansoor2020,Table 1,90% Healon,ACD_increase_after_OVD,0.84,0.23,8,mm,table,same
+Mansoor2020,Table 1,90% Healon GV,ACD_increase_after_OVD,0.91,0.21,8,mm,table,same
+Mansoor2020,Table 1,90% HPMC,ACD_increase_after_OVD,1.04,0.32,8,mm,table,same
+Mansoor2020,Table 1,150% Viscoat,ACD_increase_after_OVD,0.71,0.24,8,mm,table,same
+Mansoor2020,Table 1,150% Provisc,ACD_increase_after_OVD,0.79,0.22,8,mm,table,same
+Mansoor2020,Table 1,150% Healon,ACD_increase_after_OVD,0.68,0.31,8,mm,table,same
+Mansoor2020,Table 1,150% Healon GV,ACD_increase_after_OVD,0.81,0.16,8,mm,table,same
+Mansoor2020,Table 1,150% HPMC,ACD_increase_after_OVD,0.91,0.45,8,mm,table,same
+Mansoor2020,Table 1,90% all OVD,pre_OVD_ACD_range,2.45,2.69,40,mm,table,min and max of group means (2.45-2.69); 150%: 2.53-2.74
+Klados2024,Table 1,control,IOP_at_0uL,10.00,0.000,20,mmHg,table,porcine; BSS into vitreous at ~200 uL/min with 20 s pauses; manometer in vitreous; baseline set to 10 mmHg
+Klados2024,Table 1,control,IOP_at_50uL,15.18,2.463,20,mmHg,table,same
+Klados2024,Table 1,control,IOP_at_100uL,19.70,3.332,20,mmHg,table,same
+Klados2024,Table 1,control,IOP_at_150uL,24.59,2.175,20,mmHg,table,same
+Klados2024,Table 1,control,IOP_at_200uL,33.83,4.060,20,mmHg,table,same
+Klados2024,Table 2,control,K_0_200,0.00606,0.0006,20,1/uL,table,natural log Friedenwald coefficient; K50 0.00812 SD 0.0030; K100 0.00518; K150 0.00462; K200 0.00631
+BenAbdallah2024,Table 2,HA Utrata,IOP_drop_CCC,53.0,5.6,10,mmHg,table (WebFetch of PMC HTML),porcine; iCare ic200; before rhexis 65.5+-5.87 (outside 7-50 range); after 12.5+-2.54
+BenAbdallah2024,Table 2,HPMC Utrata,IOP_drop_CCC,51.8,8.9,10,mmHg,table (WebFetch),before 61.8+-6.74; after 10.0+-4.32
+BenAbdallah2024,Table 2,HA 23G,IOP_drop_CCC,28.5,9.7,10,mmHg,table (WebFetch),before 64.3+-6.78; after 35.8+-4.84
+BenAbdallah2024,Table 2,HPMC 23G,IOP_drop_CCC,29.1,7.9,10,mmHg,table (WebFetch),before 66.4+-9.59; after 37.3+-7.33
+BenAbdallah2024,Table 2,HA Utrata,IOP_after_CCC,12.5,2.54,10,mmHg,table (WebFetch),within iCare range
+BenAbdallah2024,Table 2,HPMC Utrata,IOP_after_CCC,10.0,4.32,10,mmHg,table (WebFetch),within range
+BenAbdallah2024,Table 2,HA 23G,IOP_after_CCC,35.8,4.84,10,mmHg,table (WebFetch),within range
+BenAbdallah2024,Table 2,HPMC 23G,IOP_after_CCC,37.3,7.33,10,mmHg,table (WebFetch),within range
+Handzel2026IntOphthalmol,Table 3,HA RN,IOP_drop_CCC,52.1,10.7,47,mmHg,table (local PDF),human; iCare 200; RN = 26G cystotome via sideport; T2 outside 7-50 range
+Handzel2026IntOphthalmol,Table 3,HPMC RN,IOP_drop_CCC,60.5,10.0,50,mmHg,table (local PDF),same
+Handzel2026IntOphthalmol,Table 3,SST RN,IOP_drop_CCC,56.6,12.7,47,mmHg,table (local PDF),same
+Handzel2026IntOphthalmol,Table 3,HA UF,IOP_drop_CCC,62.4,11.5,43,mmHg,table (local PDF),UF = Utrata forceps via main incision
+Handzel2026IntOphthalmol,Table 3,HPMC UF,IOP_drop_CCC,68.7,14.1,34,mmHg,table (local PDF),same
+Handzel2026IntOphthalmol,Table 3,SST UF,IOP_drop_CCC,70.8,9.9,40,mmHg,table (local PDF),same
+Handzel2026IntOphthalmol,Table 2,RN,IOP_T1,24.5,7.3,144,mmHg,table (local PDF),
+Handzel2026IntOphthalmol,Table 2,RN,IOP_T2,78.6,10.2,144,mmHg,table (local PDF),outside iCare range
+Handzel2026IntOphthalmol,Table 2,RN,IOP_T3,22.1,8.3,144,mmHg,table (local PDF),
+Handzel2026IntOphthalmol,Table 2,UF,IOP_T1,24.2,7.2,117,mmHg,table (local PDF),
+Handzel2026IntOphthalmol,Table 2,UF,IOP_T2,76.5,12.8,117,mmHg,table (local PDF),outside iCare range
+Handzel2026IntOphthalmol,Table 2,UF,IOP_T3,9.4,4.7,117,mmHg,table (local PDF),
+Handzel2026BMJOpen,Table 2,HA,IOP_T3,16.8,8.6,90,mmHg,text (PMC12931536),same cohort as Int Ophthalmol (HA+HPMC subset)
+Handzel2026BMJOpen,Table 2,HPMC,IOP_T3,15.5,8.2,84,mmHg,table (PMC12931536),same cohort
+Handzel2026Graefes,abstract,HA,IOP_drop_CCC,58.0,13.7,38,mmHg,abstract only,shallow-AC RCT 142 eyes; different cohort presumably; p=0.066 between OVDs
+Handzel2026Graefes,abstract,HPMC,IOP_drop_CCC,61.3,10.4,32,mmHg,abstract only,
+Handzel2026Graefes,abstract,SST,IOP_drop_CCC,64.7,13.8,72,mmHg,abstract only,
